@@ -1,5 +1,5 @@
 # Analysis Temporary of Key Features 
-## Name shop : Shoe MW ( Shoe Man Woman )
+## Name shop : Shores MW ( Shoes Men Women )
 ## Business Type : Business to Customers 
 
 ### 🛒 Customer / User
