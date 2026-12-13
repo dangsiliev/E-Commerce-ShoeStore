@@ -1,4 +1,4 @@
-# Shoes Store 👣👟👟
+# Shoes Store 👣
 ## B2C Analysis Temporary of Key Features 
 
 ### 🛒 Customer / User
