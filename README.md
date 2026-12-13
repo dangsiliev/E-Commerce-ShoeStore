@@ -1,5 +1,5 @@
 # Analysis Temporary of Key Features 
-Name shop : Shoe MW ( Shoe Man Woman )Type Business to Customers 
+Name shop : Shoe MW ( Shoe Man Woman ) Type Business to Customers 
 
 ### 🛒 Customer / User
 * Search & Filter : ស្វែងរកស្បែកជើងតាមប្រភេទ ( កីឡា, ដើរលេង, ការិយាល័យ ), ម៉ាក (Brand), ទំហំ (Size) និងតម្លៃ ។
