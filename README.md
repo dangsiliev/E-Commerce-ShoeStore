@@ -1,1 +1,1 @@
-# Final-Project-Ecommerce-26-27-SPI
+# Final Project E-Commerce 26-27 SPI
