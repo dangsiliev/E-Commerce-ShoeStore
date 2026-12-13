@@ -9,6 +9,6 @@
 
 ### 🛠️ Admin Dashboard
 * Product Management : បន្ថែម កែប្រែ និងលុបម៉ូដស្បែកជើង ព្រមទាំងកំណត់ចំនួនស្តុក (Stock) ។
-* Category & Brand Management : រៀបចំប្រភេទ និងម៉ាកស្បែកជើង។
+* Category & Brand Management : រៀបចំប្រភេទ និងម៉ាកស្បែកជើង ។
 * Order Management : ពិនិត្យ និងប្តូរស្ថានភាពការបញ្ជាទិញ (Pending, Shipping, Completed) ។
 * Customer Management : មើលបញ្ជីឈ្មោះអតិថិជនដែលបានចុះឈ្មោះ ។
